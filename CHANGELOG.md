@@ -9,4 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.0] - 2026-12-30
+
 - Initial Release
+
+[unreleased]: https://github.com/knudmuhko/DaveTower/compare/v1.0...HEAD
+[v1.0]: https://github.com/knudmuhko/DaveTower/compare/5dd652e047a79767599dbaa2021c7940deed3f60...v1.0
